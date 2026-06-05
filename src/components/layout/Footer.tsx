@@ -64,16 +64,6 @@ const Footer: React.FC = () => {
                   <Mail size={18} className="mr-2" /> etienne@recklessbear.co.za
                 </a>
               </div>
-              
-              <div className="space-y-2 pt-3 border-t border-rb-gray-800">
-                <p className="text-rb-gray-300 font-medium">Janco Tiedt</p>
-                <a href="tel:0766890383" className="flex items-center text-rb-gray-400 hover:text-rb-red transition-colors duration-200">
-                  <Phone size={18} className="mr-2" /> 076 689 0383
-                </a>
-                <a href="mailto:janco@recklessbear.co.za" className="flex items-center text-rb-gray-400 hover:text-rb-red transition-colors duration-200">
-                  <Mail size={18} className="mr-2" /> janco@recklessbear.co.za
-                </a>
-              </div>
 
               <a href="https://maps.app.goo.gl/qtmuTbufg5rCqvjP7" target="_blank" rel="noopener noreferrer" className="text-rb-gray-400 hover:text-rb-red transition-colors duration-200 mt-3 block">
                 Johannesburg, South Africa

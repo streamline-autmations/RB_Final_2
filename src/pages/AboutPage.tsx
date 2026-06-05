@@ -128,7 +128,7 @@ const AboutPage: React.FC = () => {
               The passionate individuals behind RecklessBear
             </p>
           </motion.div>
-          
+          c
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
@@ -136,13 +136,6 @@ const AboutPage: React.FC = () => {
                 position: 'Director of Printing and Pressing',
                 email: 'zander@recklessbear.co.za',
                 phone: '082 384 1522',
-                image: null
-              },
-              {
-                name: 'Janco Tiedt',
-                position: 'Director',
-                email: 'janco@recklessbear.co.za',
-                phone: '076 689 0383',
                 image: null
               },
               {
