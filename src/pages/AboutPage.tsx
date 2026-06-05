@@ -128,7 +128,7 @@ const AboutPage: React.FC = () => {
               The passionate individuals behind RecklessBear
             </p>
           </motion.div>
-          c
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
